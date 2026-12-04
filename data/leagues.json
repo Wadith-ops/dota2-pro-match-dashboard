@@ -10423,6 +10423,8 @@
     {"league_id": 20690, "name": "Кубок России Сбера 2026", "tier1_event": null, "verdict": "pending"},
     {"league_id": 20498, "name": "Asgard Championship S2", "tier1_event": null, "verdict": "pending"},
     {"league_id": 20609, "name": "Asgard Championship S3", "tier1_event": null, "verdict": "pending"},
-    {"league_id": 20658, "name": "Asgard Championship", "tier1_event": null, "verdict": "pending"}
+    {"league_id": 20658, "name": "Asgard Championship", "tier1_event": null, "verdict": "pending"},
+    {"league_id": 20368, "name": "IESF World Esports Championship 2026", "tier1_event": null, "verdict": "pending"},
+    {"league_id": 20709, "name": "Dota League Ec ", "tier1_event": null, "verdict": "pending"}
   ]
 }
