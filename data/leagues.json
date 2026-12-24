@@ -10429,6 +10429,10 @@
     {"league_id": 20759, "name": "PARI Universe 2 by FISSURE | Closed Qualifiers", "tier1_event": null, "verdict": "pending"},
     {"league_id": 20567, "name": "Destiny League", "tier1_event": null, "verdict": "pending"},
     {"league_id": 20667, "name": "1win Streamers League #4", "tier1_event": null, "verdict": "pending"},
-    {"league_id": 20680, "name": "WINLINE Star Series Season 5", "tier1_event": null, "verdict": "pending"}
+    {"league_id": 20680, "name": "WINLINE Star Series Season 5", "tier1_event": null, "verdict": "pending"},
+    {"league_id": 20577, "name": "GGD2L US inhouse league Season 2", "tier1_event": null, "verdict": "pending"},
+    {"league_id": 20578, "name": "GGD2L Europe Season 1", "tier1_event": null, "verdict": "pending"},
+    {"league_id": 20752, "name": "GGD2L Europe Season 1", "tier1_event": null, "verdict": "pending"},
+    {"league_id": 20800, "name": "PARI Universe by FISSURE Episode 2", "tier1_event": null, "verdict": "pending"}
   ]
 }
