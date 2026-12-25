@@ -10433,6 +10433,8 @@
     {"league_id": 20577, "name": "GGD2L US inhouse league Season 2", "tier1_event": null, "verdict": "pending"},
     {"league_id": 20578, "name": "GGD2L Europe Season 1", "tier1_event": null, "verdict": "pending"},
     {"league_id": 20752, "name": "GGD2L Europe Season 1", "tier1_event": null, "verdict": "pending"},
-    {"league_id": 20800, "name": "PARI Universe by FISSURE Episode 2", "tier1_event": null, "verdict": "pending"}
+    {"league_id": 20800, "name": "PARI Universe by FISSURE Episode 2", "tier1_event": null, "verdict": "pending"},
+    {"league_id": 20730, "name": "DODSTER INTERNATIONAL", "tier1_event": null, "verdict": "pending"},
+    {"league_id": 20795, "name": "1win Essence IV", "tier1_event": null, "verdict": "pending"}
   ]
 }
